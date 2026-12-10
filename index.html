@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Portfolio de Nathan Rey : projets en gestion de projet et marketing événementiel dans le jeu vidéo, l'esport et le sport. Recherche une alternance à partir de septembre 2027.">
+<meta property="og:title" content="Nathan Rey · Portfolio">
+<meta property="og:description" content="Portfolio de Nathan Rey : projets en gestion de projet et marketing événementiel dans le jeu vidéo, l'esport et le sport. Recherche une alternance à partir de septembre 2027.">
+<meta property="og:type" content="website">
+<title>Nathan Rey · Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, dossier de candidature à lire en deux minutes
+   IDEA le book d'un étudiant en business du jeu vidéo : vitrine d'abord, archive complète ensuite
+   PICTURE le parcours en cinq stations, de la compta à l'alternance de sept. 2027
+   COLOUR beige du CV, brun et terre cuite, accent terre cuite pour l'étape à venir
+   TYPE Poppins 600 pour les titres, Poppins 400 pour le texte (comme le CV)
+   LAYOUT laptop : texte à gauche, photo à droite (le regard tourné vers le texte), parcours dessous ; téléphone : tout empilé */
+:root{color-scheme:light dark;--bg:light-dark(#faf3ea,#1b1612);--panel:light-dark(#ffffff,#26201b);--ink:light-dark(#2a211b,#f2e8dd);--soft:light-dark(#6b5a4e,#c2b2a4);--brown:light-dark(#8e7464,#c9ab95);--clay:light-dark(#9f5f3c,#e09a72);--band:light-dark(#8e7464,#3a2e26);--onband:#fff8f1;--line:light-dark(#e6d6c4,#3d332b);--tint:light-dark(#f1e3d3,#2b231d)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,h3{font-weight:600;letter-spacing:-.02em;line-height:1.1;margin:0}
+h1{font-size:clamp(36px,5vw,52px)}
+h2{font-size:clamp(24px,3vw,32px)}
+h3{font-size:19px}
+p{margin:0}
+a{color:var(--clay)}
+b,strong{font-weight:600}
+.top{background:var(--band);color:var(--onband);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.5rem)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:36px;align-items:center}
+.head img{width:190px;height:190px;border-radius:50%;border:4px solid var(--onband);object-fit:cover;display:block}
+.role{font-size:18px;font-weight:600;color:#f6d3bd;margin-top:8px}
+.lead{font-size:17px;max-width:62ch;margin-top:12px;opacity:.95}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.links a{color:var(--onband);text-decoration:none;border:1px solid rgba(255,248,241,.55);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:500}
+.links a:hover,.links a:focus-visible{background:rgba(255,248,241,.14)}
+.route{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:34px}
+.stop{position:relative;padding:34px 18px 4px 0}
+.stop::before{content:"";position:absolute;top:10px;left:0;right:0;height:3px;background:rgba(255,248,241,.45)}
+.stop::after{content:"";position:absolute;top:2px;left:0;width:19px;height:19px;border-radius:50%;background:var(--onband)}
+.stop.next::after{background:#e8a27c;box-shadow:0 0 0 5px rgba(232,162,124,.3)}
+.stop.next::before{background:repeating-linear-gradient(90deg,rgba(255,248,241,.6) 0 8px,transparent 8px 14px)}
+.when{font-size:14px;font-weight:600;white-space:nowrap}
+.what{font-size:17px;font-weight:600;margin:4px 0 8px;line-height:1.25}
+.stop ul{margin:0;padding:0;list-style:none;font-size:14px;line-height:1.5;opacity:.92}
+.stop li{margin-bottom:4px}
+.sechead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px;margin-bottom:20px}
+.sechead p{color:var(--soft);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px 24px;display:flex;flex-direction:column;gap:12px}
+.card.wide{grid-column:1/-1}
+.meta{font-size:14px;color:var(--soft)}
+.card dl{margin:0;display:grid;grid-template-columns:7.4em minmax(0,1fr);gap:6px 14px;font-size:15px}
+.card dt{font-weight:600;color:var(--brown)}
+.card dd{margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.tags span{font-size:13px;background:color-mix(in srgb,var(--brown) 14%,transparent);border-radius:6px;padding:3px 9px}
+.lessonband{background:var(--tint)}
+.lesson{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}
+.lesson h2{margin-bottom:14px}
+.steps{display:grid;gap:14px}
+.step{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start}
+.dot{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:600;font-size:14px;background:var(--brown);color:var(--onband)}
+.step.end .dot{background:var(--clay)}
+.step b{display:block}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.filters button{font:500 14px Poppins,system-ui,sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:9px 16px;min-height:40px;cursor:pointer}
+.filters button:hover{border-color:var(--brown)}
+.filters button[aria-pressed=true]{background:var(--brown);border-color:var(--brown);color:var(--onband)}
+.filters button:focus-visible{outline:2px solid var(--clay);outline-offset:2px}
+.year{margin-bottom:26px}
+.year h3{font-size:18px;padding-bottom:8px;border-bottom:2px solid var(--brown);margin-bottom:4px;display:flex;justify-content:space-between;gap:12px}
+.year h3 span{font-weight:400;font-size:14px;color:var(--soft)}
+.row{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:4px 22px;padding:14px 0;border-bottom:1px solid var(--line)}
+.row .d{font-size:14px;color:var(--soft);font-weight:500;padding-top:2px}
+.row .t{font-weight:600;font-size:16px}
+.row .c{font-size:14px;color:var(--soft)}
+.row .x{font-size:15px;margin-top:4px}
+.row .r{font-size:15px;margin-top:4px}
+.row .r b{color:var(--clay)}
+.empty{color:var(--soft);padding:16px 0}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}
+.skills h3{margin-bottom:10px;font-size:17px}
+.skills ul{margin:0;padding-left:18px;font-size:15px}
+.note{font-size:14px;color:var(--soft);margin-top:14px}
+.foot{background:var(--band);color:var(--onband)}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+.foot a{color:var(--onband)}
+@media(max-width:980px){.route{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:12px}}
+@media(max-width:860px){.lesson{grid-template-columns:minmax(0,1fr)}.skills{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.head img{width:150px;height:150px}}
+@media(max-width:640px){.head{grid-template-columns:minmax(0,1fr)}.head img{grid-row:1;width:120px;height:120px}.grid{grid-template-columns:minmax(0,1fr)}.route{grid-template-columns:minmax(0,1fr)}.stop{padding:0 0 18px 34px}.stop::before{top:0;bottom:0;left:9px;right:auto;width:3px;height:auto}.stop::after{top:0}.stop.next::before{background:repeating-linear-gradient(180deg,rgba(255,248,241,.6) 0 8px,transparent 8px 14px)}.skills{grid-template-columns:minmax(0,1fr)}.card dl{grid-template-columns:minmax(0,1fr)}.card dt{margin-top:6px}.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<header class="band top">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h1>Nathan Rey</h1>
+        <div class="role">Gestion de projet · Marketing événementiel</div>
+        <p class="lead">Passionné de jeu vidéo, d'esport et de sport, j'aime <b>coordonner des équipes</b> et mener un projet de l'idée au <b>jour J</b>, sans perdre de vue le <b>budget</b>. Je recherche une <b>alternance de 2 ans</b> en gestion de projet ou en marketing événementiel, dans le jeu vidéo, l'esport ou le sport, à partir de <b>septembre 2027</b>, au rythme de <b>3 semaines en entreprise / 1 semaine à l'école</b>.</p>
+        <div class="links">
+          <a href="https://www.linkedin.com/in/nathan-rey-172b762a2/">LinkedIn</a>
+          <a href="mailto:nrey@gaming.bs">nrey@gaming.bs</a>
+          <a href="#phares">Projets phares</a>
+          <a href="#tous">Tous les projets</a>
+        </div>
+      </div>
+      <img src="photo.jpg" alt="Photo de Nathan Rey">
+    </div>
+    <div class="route" aria-label="Parcours">
+      <div class="stop"><div class="when">2023 – 2024</div><div class="what">Comptabilité</div><ul><li>Assistant comptable, CDD de 6 mois</li><li>A&amp;A Audit conseil et comptabilité</li></ul></div>
+      <div class="stop"><div class="when">2024 – 2025</div><div class="what">Gaming Campus, 1re année</div><ul><li>SEO, marketing opérationnel</li><li>Création graphique, HTML/CSS</li></ul></div>
+      <div class="stop"><div class="when">2025 – 2026</div><div class="what">2e année</div><ul><li>Mini Studio : lead marketing</li><li>Business plan, plan de communication</li><li>Ma micro-entreprise</li></ul></div>
+      <div class="stop"><div class="when">2026 – 2027</div><div class="what">3e année</div><ul><li>Rewind : no-code et IA</li><li>Launch party en anglais</li><li>Stream caritatif Téléthon</li></ul></div>
+      <div class="stop next"><div class="when">Septembre 2027</div><div class="what">Alternance recherchée</div><ul><li>MBA en 2 ans, titre RNCP niveau 7</li><li>Rythme 3 semaines / 1 semaine</li><li>Mobile partout en France</li></ul></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="band" id="phares">
+    <div class="wrap">
+      <div class="sechead"><h2>Projets phares</h2><p>Les projets où mon rôle est le plus clair.</p></div>
+      <div class="grid">
+        <article class="card wide">
+          <h3>Rewind : web app no-code avec IA</h3>
+          <div class="meta">Product Builder · oct. – nov. 2026 · équipe de 4 · 2 semaines</div>
+          <dl>
+            <dt>Problème</dt><dd>Les associations qui organisent des événements gaming et esport perdent leurs informations (prestataires, budgets) à chaque changement de bureau.</dd>
+            <dt>Solution</dt><dd>Une mémoire opérationnelle : chaque nouveau bureau prépare ses événements à partir de ce que le précédent a réellement payé. À la clôture d'un événement, un rapport de passation est rédigé automatiquement.</dd>
+            <dt>Mon rôle</dt><dd>Scénario d'automatisation <b>Make</b> avec <b>IA générative</b>, gestion des erreurs, <b>backlog</b> et suivi des bugs dans Notion, wireframes Miro ; <b>démo live</b> en soutenance.</dd>
+            <dt>Travailler avec l'IA</dt><dd>J'ai construit l'outil en binôme avec un assistant IA (Claude), avec une règle simple : rien n'est validé avant d'avoir été vérifié dans l'outil. Quand le premier rapport a déclaré « hors budget » un événement passé sous son budget, on a changé la répartition des rôles : Airtable calcule les chiffres, l'IA ne fait que rédiger. Le rapport suivant était juste.</dd>
+          </dl>
+          <div class="tags"><span>Make</span><span>IA générative</span><span>Airtable</span><span>Softr</span><span>Notion</span><span>Miro</span></div>
+        </article>
+        <article class="card">
+          <h3>Mini Studio : The Walkman</h3>
+          <div class="meta">Jeu PC 2D · mars 2026 · équipe de 12 · 2 semaines</div>
+          <dl>
+            <dt>Contexte</dt><dd>Produire un jeu 2D sur un moteur C++ maison, avec trois filières (Business, Art, Tech).</dd>
+            <dt>Mon rôle</dt><dd><b>Lead marketing.</b></dd>
+            <dt>Livré</dt><dd>Un niveau complet et un combat de boss jouables.</dd>
+            <dt>Suite</dt><dd>En décembre 2026, <b>post-mortem</b> croisé de trois équipes : causes (Ishikawa), <b>OKR</b>, matrice <b>RACI</b> et plan de production.</dd>
+          </dl>
+          <div class="tags"><span>Lead marketing</span><span>OKR</span><span>RACI</span><span>Post-mortem</span></div>
+        </article>
+        <article class="card">
+          <h3>Launch party : Clair Obscur: Expedition 33</h3>
+          <div class="meta">Organisation d'événement, en anglais · nov. – déc. 2026</div>
+          <dl>
+            <dt>Contexte</dt><dd>Projet de groupe mené <b>en anglais</b> : préparer la soirée de lancement d'un jeu vidéo.</dd>
+            <dt>Mon rôle</dt><dd>Pôle <b>matériel et lieu</b> : choix de l'équipement et <b>arbitrages budgétaires</b>.</dd>
+          </dl>
+          <div class="tags"><span>Événementiel</span><span>Budget</span><span>Anglais</span></div>
+        </article>
+        <article class="card">
+          <h3>Stream caritatif pour le Téléthon</h3>
+          <div class="meta">Hors cours · 4 – 6 déc. 2026 · 48 h de live</div>
+          <dl>
+            <dt>Contexte</dt><dd>Événement caritatif auquel participait le Gaming Campus : 48 heures de stream depuis le campus, avec d'autres streamers.</dd>
+            <dt>Ce que j'ai fait</dt><dd>Mon premier stream Twitch : <b>paliers de dons</b> sur un compteur cumulé, défis pour les donateurs.</dd>
+            <dt>Résultat</dt><dd><b>376 € récoltés</b> sur ma chaîne.</dd>
+          </dl>
+          <div class="tags"><span>Twitch</span><span>Caritatif</span><span>Animation</span></div>
+        </article>
+        <article class="card">
+          <h3>Esport Manager : business plan d'un studio</h3>
+          <div class="meta">Création d'entreprise et comptabilité · oct. 2025 · équipe de 4</div>
+          <dl>
+            <dt>Contexte</dt><dd>Monter le dossier de création d'un studio fictif qui développe un jeu de gestion d'équipe esport.</dd>
+            <dt>Mon rôle</dt><dd>J'ai réalisé <b>la majorité du projet</b>.</dd>
+            <dt>Livré</dt><dd>Statut juridique (SAS), <b>plan de financement</b> d'1 M€ (apports, business angels, aides publiques, prêt bancaire, crowdfunding) et <b>compte de résultat prévisionnel</b>.</dd>
+          </dl>
+          <div class="tags"><span>Business plan</span><span>Financement</span><span>Excel</span></div>
+        </article>
+        <article class="card">
+          <h3>Projet d'innovation pour une entreprise partenaire</h3>
+          <div class="meta">Marketing et management de l'innovation · nov. 2026 · équipe de 6</div>
+          <dl>
+            <dt>Contexte</dt><dd>Trouver un nouveau débouché à la technologie d'une entreprise du divertissement et le défendre sous forme de proposition chiffrée.</dd>
+            <dt>Mon rôle</dt><dd>Volet financier : <b>modèle économique</b> et <b>scénarios de revenus sur 3 ans</b>.</dd>
+          </dl>
+          <div class="tags"><span>Business model</span><span>Scénarios financiers</span><span>Innovation</span></div>
+        </article>
+        <article class="card">
+          <h3>Data for Business : Marvel Rivals</h3>
+          <div class="meta">Projet individuel · oct. 2026</div>
+          <dl>
+            <dt>Contexte</dt><dd>Construire un plan de collecte et d'usage des données pour un jeu en ligne existant.</dd>
+            <dt>Mon angle</dt><dd>Le <b>matchmaking</b> des parties classées.</dd>
+            <dt>Livré</dt><dd>Un dossier écrit et un <b>pitch de 5 minutes</b>.</dd>
+          </dl>
+          <div class="tags"><span>Data</span><span>Plan de collecte</span><span>Pitch</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band lessonband">
+    <div class="wrap lesson">
+      <div>
+        <h2>Ce qu'un échec m'a appris</h2>
+        <p>En mai 2026, pour mon stage de 2e année, j'ai créé ma propre micro-entreprise : À Vos Tombes, un service d'entretien de sépultures dans l'Ain. J'ai tout construit moi-même, de l'immatriculation à la prospection. L'activité n'a pas trouvé sa demande, et j'ai décidé de l'arrêter en décembre 2026.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="dot">1</div><div><b>Ce que j'ai fait</b>Immatriculation, deux formules et des contrats d'entretien annuels, prospection locale (mairies, flyers, page Facebook, bouche-à-oreille).</div></div>
+        <div class="step"><div class="dot">2</div><div><b>Le résultat</b>Deux clients, tous deux dans mon entourage proche.</div></div>
+        <div class="step"><div class="dot">3</div><div><b>Pourquoi</b>Une demande trop faible, des ménages qui réduisent leurs dépenses et de l'attentisme à l'approche des élections. Surtout, mon lancement reposait sur des suppositions et sur quelques avis de mon entourage, pas sur une vraie étude de la demande.</div></div>
+        <div class="step end"><div class="dot">4</div><div><b>Ce que j'en retiens</b>Valider la demande sur le terrain avant de lancer, et choisir le bon moment : le timing d'un lancement compte autant que l'offre.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="tous">
+    <div class="wrap">
+      <div class="sechead"><h2>Tous mes projets au Gaming Campus</h2><p id="count"></p></div>
+      <div class="filters" role="group" aria-label="Filtrer par domaine">
+        <button type="button" data-f="all" aria-pressed="true">Tous</button>
+        <button type="button" data-f="mkt" aria-pressed="false">Marketing et communication</button>
+        <button type="button" data-f="evt" aria-pressed="false">Événementiel</button>
+        <button type="button" data-f="ges" aria-pressed="false">Gestion, finance et droit</button>
+        <button type="button" data-f="cre" aria-pressed="false">Création et tech</button>
+      </div>
+      <div id="list"></div>
+      <p class="note">Sauf mention « Mon rôle », il s'agit de projets de groupe : la description présente le livrable de l'équipe.</p>
+    </div>
+  </section>
+
+  <section class="band lessonband">
+    <div class="wrap">
+      <h2>Compétences</h2>
+      <div class="skills">
+        <div><h3>Gestion de projet</h3><ul><li>Jalons, backlog, OKR, RACI</li><li>Budget et prévisionnel</li><li>Coordination d'équipes pluridisciplinaires</li></ul></div>
+        <div><h3>Marketing et événementiel</h3><ul><li>Organisation d'événement : lieu, matériel, budget</li><li>Étude de marché et positionnement</li><li>Identité de marque : ton et registre</li><li>Pitch et prise de parole</li></ul></div>
+        <div><h3>Outils</h3><ul><li>Excel, Word, PowerPoint, Canva, Figma</li><li>Notion, Miro, Airtable, Softr, Make</li><li>WordPress / WooCommerce</li><li>IA générative : prompts, automatisation, vérification</li></ul></div>
+      </div>
+      <p class="note">Langues : français (natif), anglais (B2, professionnel). Permis B. Mobile partout en France.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="band foot">
+  <div class="wrap">
+    <div><b>Nathan Rey</b> · alternance à partir de septembre 2027 · France entière</div>
+    <div><a href="https://www.linkedin.com/in/nathan-rey-172b762a2/">LinkedIn</a> · nrey@gaming.bs</div>
+  </div>
+</footer>
+
+<script>
+{
+const Y={3:'3e année · 2026 – 2027',2:'2e année · 2025 – 2026',1:'1re année · 2024 – 2025'};
+const P=[
+[3,'2027','Intérim Master','Jeu coopératif en ligne (Unity) · 15 personnes, 3 filières','Préproduction puis production de 3 mois chacune. Pitch validé, démarrage à venir.','prévu en marketing, comptabilité et partenariats.',['mkt','ges']],
+[3,'déc. 2026','Stream caritatif pour le Téléthon','Hors cours · 48 h de live depuis le campus','Premier stream Twitch, paliers de dons et défis pour les donateurs.','Streamer : 376 € récoltés sur ma chaîne.',['evt']],
+[3,'déc. 2026','Post-mortem croisé du Mini Studio','Management d\'équipe','Diagnostic de trois équipes, analyse des causes (Ishikawa), OKR, matrice RACI et plan de production.','',['ges']],
+[3,'nov. – déc. 2026','Launch party : Clair Obscur: Expedition 33','Cours d\'anglais · projet mené en anglais','Préparation de la soirée de lancement d\'un jeu vidéo.','Pôle matériel et lieu : équipement et arbitrages budgétaires.',['evt']],
+[3,'nov. 2026','Projet d\'innovation pour une entreprise partenaire','Marketing et management de l\'innovation · équipe de 6','Nouveau débouché pour la technologie d\'une entreprise du divertissement, défendu sous forme de proposition chiffrée.','Volet financier : modèle économique et scénarios de revenus sur 3 ans.',['ges','mkt']],
+[3,'oct. – nov. 2026','Rewind','Product Builder (no-code) · équipe de 4','Web app de mémoire opérationnelle pour les associations gaming et esport, avec rapport de passation rédigé par IA.','Automatisation Make avec IA, Notion, Miro, démo live.',['cre']],
+[3,'oct. 2026','Party Toys','Direction artistique et contenus créatifs','Identité d\'un party game fictif, pour une cible de 18-30 ans.','Ton, vocabulaire et registre de la marque.',['mkt']],
+[3,'oct. 2026','Data for Business : Marvel Rivals','Projet individuel','Plan de collecte de données sur le matchmaking classé ; dossier écrit et pitch de 5 minutes.','Projet réalisé seul.',['mkt']],
+[2,'mai – déc. 2026','À Vos Tombes','Stage de 2e année · micro-entreprise','Entretien de sépultures dans l\'Ain : offre, tarifs, prospection locale. Activité arrêtée faute de demande.','Fondateur.',['ges','mkt']],
+[2,'mai 2026','RetroGame Revival','E-commerce · équipe de 4','Boutique WooCommerce d\'une enseigne fictive de retrogaming : plus de 100 fiches produits, livraison, TVA, paiement, CGV et RGPD.','Configuration de WooCommerce et base produits en CSV.',['cre']],
+[2,'avr. 2026','Job Behind','Droit des entrepreneurs · équipe de 4','Start-up fictive de gamification au travail : statut juridique, financement, pacte d\'associés, répartition du capital, filiales.','',['ges']],
+[2,'mars 2026','Mini Studio : The Walkman','Jeu PC 2D · équipe de 12, 3 filières','Un niveau complet et un combat de boss jouables en 2 semaines.','Lead marketing.',['mkt']],
+[2,'févr. – mars 2026','La Bête de Myrelingues','Gamification de l\'expérience client · équipe de 4','Stratégie marketing d\'un jeu, positionnement sur Steam, planning éditorial et KPI.','',['mkt']],
+[2,'févr. 2026','Audit d\'un site e-commerce de padel','Business model du e-commerce · équipe de 5','Audit et refonte : SEO, page d\'accueil, filtres, comparateur, maquette Figma.','',['mkt','cre']],
+[2,'janv. 2026','Seven Deadly Sins: Origin','Plan de communication global · équipe de 4','Brand guidelines, personas, roadmap de lancement, sélection d\'influenceurs, calendrier de contenu et press kit.','',['mkt']],
+[2,'janv. 2026','Réalité virtuelle et mémoire','Technologies immersives · équipe de 4','Rapport et présentation sur la VR au service de la transmission mémorielle, avec le cas du Musée de la Résistance et de la Déportation de Lyon.','',['cre']],
+[2,'janv. 2026','Podcast sur le net art','Culture de l\'image et arts numériques · équipe de 4','Un podcast et un article sur le net art.','Intervenant du podcast.',['cre']],
+[2,'déc. 2025','Branding d\'un événement','Social branding et community management (en anglais) · équipe de 4','Identité d\'un événement fictif autour d\'une personnalité et calendrier éditorial.','',['mkt','evt']],
+[2,'nov. 2025','Chimeria','Méthodes agiles · équipe de 4','Game Concept Document, backlog (15 personnes, budget de 150 k€, vertical slice en 5 mois) et diagramme de Gantt.','',['ges']],
+[2,'nov. 2025','Stream pack Twitch','After Effects et motion design · équipe de 4','Overlays, alertes, écrans de début et de pause, transitions et moodboard.','',['cre']],
+[2,'oct. 2025','Esport Manager','Création d\'entreprise et comptabilité · équipe de 4','Business plan d\'un studio fictif : statut, plan de financement d\'1 M€, compte de résultat prévisionnel.','J\'ai réalisé la majorité du projet.',['ges']],
+[2,'oct. 2025','Plan marketing digital','Marketing digital et SEA · équipe de 4','Plan marketing et tableau de bord de KPI par canal (TikTok, YouTube, Instagram, SEA, e-mailing, Discord) avec objectifs chiffrés.','',['mkt']],
+[1,'avr. 2025','Projet HTML/CSS avec framework','Framework CSS · binôme','Site construit avec un framework CSS.','',['cre']],
+[1,'mars 2025','La Looterie','Marketing opérationnel · équipe de 3','Plan marketing opérationnel.','',['mkt']],
+[1,'févr. 2025','Infographie','Création graphique niveau 2 · équipe de 3','Infographie réalisée sur Photoshop.','',['cre']],
+[1,'janv. 2025','Sentinels : stratégie SEO','SEO · équipe de 3','Présentation SEO, carte mentale des mots-clés et calendrier SEO.','',['mkt']],
+[1,'déc. 2024','Plaidoirie en droit d\'auteur','Droit d\'auteur · équipe de 3','Conclusions côté accusation et côté défense.','',['ges']],
+[1,'déc. 2024','Dossier insights','Les insights en communication · équipe de 3','Dossier sur les insights en communication.','',['mkt']],
+[1,'nov. 2024','Projet design','Création graphique niveau 1 · binôme','Projet final sur Photoshop et présentation du design.','',['cre']],
+[1,'automne 2024','Premier site HTML','HTML-CSS · binôme','Site codé en HTML et CSS.','',['cre']],
+[1,'2024 – 2025','Jeu de société','Projet commun jeux de plateau','Conception d\'un jeu de société en sprint d\'une semaine.','',['cre']]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const list=document.getElementById('list'),count=document.getElementById('count');
+function render(f){
+  const rows=P.filter(p=>f==='all'||p[6].includes(f));
+  count.textContent=rows.length+(rows.length>1?' projets':' projet');
+  if(!rows.length){list.innerHTML='<p class="empty">Aucun projet dans ce domaine.</p>';return}
+  list.innerHTML=[3,2,1].map(y=>{
+    const r=rows.filter(p=>p[0]===y);
+    if(!r.length)return'';
+    return '<div class="year"><h3>'+esc(Y[y])+'<span>'+r.length+'</span></h3>'+r.map(p=>'<div class="row"><div class="d">'+esc(p[1])+'</div><div><div class="t">'+esc(p[2])+'</div><div class="c">'+esc(p[3])+'</div><div class="x">'+esc(p[4])+'</div>'+(p[5]?'<div class="r"><b>Mon rôle :</b> '+esc(p[5])+'</div>':'')+'</div></div>').join('')+'</div>';
+  }).join('');
+}
+const btns=[...document.querySelectorAll('.filters button')];
+btns.forEach(b=>b.addEventListener('click',()=>{btns.forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));render(b.dataset.f)}));
+render('all');
+}
+</script>
+</body>
+</html>
